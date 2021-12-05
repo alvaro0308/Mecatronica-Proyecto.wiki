@@ -1,1 +1,2 @@
-Hardware
+1. Diseño
+2. Componentes
